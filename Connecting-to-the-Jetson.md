@@ -15,3 +15,7 @@ The Jetson currently has a manual static IP set for it's ethernet interface (192
 ## Update Time Over Command Line and Internet
 
 ```sudo date -s "$(wget -qSO- --max-redirect=0 google.com 2>&1 | grep Date: | cut -d' ' -f5-8)Z"```
+
+## Git Commit Without Permanently Setting User IDs
+
+git -c "user.name=[Your Name]" -c "user.email=[your email @ blah]" commit -m "[message]"
