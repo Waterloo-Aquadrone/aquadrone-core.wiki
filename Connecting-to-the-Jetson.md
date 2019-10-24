@@ -11,3 +11,7 @@ The Jetson currently has a manual static IP set for it's ethernet interface (192
 
 ## Connect to Network Over Command Line
 ```sudo nmtui```
+
+## Update Time Over Command Line and Internet
+
+```sudo date -s "$(wget -qSO- --max-redirect=0 google.com 2>&1 | grep Date: | cut -d' ' -f5-8)Z"```
