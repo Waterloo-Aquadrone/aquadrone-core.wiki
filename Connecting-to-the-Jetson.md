@@ -6,3 +6,8 @@ The Jetson currently has a manual static IP set for it's ethernet interface (192
 * Address: 192.168.1.10 [address that is not the jetson]
 * Netmask: 255.255.255.0 [copied from jetson ifconfig]
 * Gateway: 192.168.1.1 [possibly just by default]
+
+# Useful Command Line Tools
+
+## Connect to Network Over Command Line
+```sudo nmtui```
